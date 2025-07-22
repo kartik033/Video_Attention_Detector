@@ -1,0 +1,252 @@
+{
+  "video_filename": "20250719_224748_video2.mp4",
+  "processing_timestamp": "2025-07-19T22:47:55.149326",
+  "total_frames": 16,
+  "total_faces": 12,
+  "overall_attention_score": 0.0,
+  "frame_results": [
+    {
+      "frame_number": 0,
+      "timestamp": 0.0,
+      "faces_detected": 1,
+      "attention_score": 0.0,
+      "faces": [
+        {
+          "face": {
+            "x": 530,
+            "y": 291,
+            "width": 318,
+            "height": 318
+          },
+          "is_attentive": false,
+          "confidence": 0.04840648174285889
+        }
+      ]
+    },
+    {
+      "frame_number": 1,
+      "timestamp": 1.0,
+      "faces_detected": 1,
+      "attention_score": 0.0,
+      "faces": [
+        {
+          "face": {
+            "x": 509,
+            "y": 201,
+            "width": 321,
+            "height": 321
+          },
+          "is_attentive": false,
+          "confidence": 0.062354911118745804
+        }
+      ]
+    },
+    {
+      "frame_number": 2,
+      "timestamp": 2.0,
+      "faces_detected": 1,
+      "attention_score": 0.0,
+      "faces": [
+        {
+          "face": {
+            "x": 504,
+            "y": 196,
+            "width": 325,
+            "height": 325
+          },
+          "is_attentive": false,
+          "confidence": 0.05758870765566826
+        }
+      ]
+    },
+    {
+      "frame_number": 3,
+      "timestamp": 3.0,
+      "faces_detected": 0,
+      "attention_score": 0.0,
+      "faces": []
+    },
+    {
+      "frame_number": 4,
+      "timestamp": 4.0,
+      "faces_detected": 0,
+      "attention_score": 0.0,
+      "faces": []
+    },
+    {
+      "frame_number": 5,
+      "timestamp": 5.0,
+      "faces_detected": 0,
+      "attention_score": 0.0,
+      "faces": []
+    },
+    {
+      "frame_number": 6,
+      "timestamp": 6.0,
+      "faces_detected": 0,
+      "attention_score": 0.0,
+      "faces": []
+    },
+    {
+      "frame_number": 7,
+      "timestamp": 7.0,
+      "faces_detected": 0,
+      "attention_score": 0.0,
+      "faces": []
+    },
+    {
+      "frame_number": 8,
+      "timestamp": 8.0,
+      "faces_detected": 1,
+      "attention_score": 0.0,
+      "faces": [
+        {
+          "face": {
+            "x": 530,
+            "y": 158,
+            "width": 364,
+            "height": 364
+          },
+          "is_attentive": false,
+          "confidence": 0.05853802710771561
+        }
+      ]
+    },
+    {
+      "frame_number": 9,
+      "timestamp": 9.0,
+      "faces_detected": 2,
+      "attention_score": 0.0,
+      "faces": [
+        {
+          "face": {
+            "x": 423,
+            "y": 175,
+            "width": 368,
+            "height": 368
+          },
+          "is_attentive": false,
+          "confidence": 0.05286577343940735
+        },
+        {
+          "face": {
+            "x": 570,
+            "y": 179,
+            "width": 353,
+            "height": 353
+          },
+          "is_attentive": false,
+          "confidence": 0.06251432746648788
+        }
+      ]
+    },
+    {
+      "frame_number": 10,
+      "timestamp": 10.0,
+      "faces_detected": 1,
+      "attention_score": 0.0,
+      "faces": [
+        {
+          "face": {
+            "x": 556,
+            "y": 177,
+            "width": 342,
+            "height": 342
+          },
+          "is_attentive": false,
+          "confidence": 0.057717982679605484
+        }
+      ]
+    },
+    {
+      "frame_number": 11,
+      "timestamp": 11.0,
+      "faces_detected": 1,
+      "attention_score": 0.0,
+      "faces": [
+        {
+          "face": {
+            "x": 466,
+            "y": 153,
+            "width": 371,
+            "height": 371
+          },
+          "is_attentive": false,
+          "confidence": 0.05612723156809807
+        }
+      ]
+    },
+    {
+      "frame_number": 12,
+      "timestamp": 12.0,
+      "faces_detected": 1,
+      "attention_score": 0.0,
+      "faces": [
+        {
+          "face": {
+            "x": 404,
+            "y": 164,
+            "width": 326,
+            "height": 326
+          },
+          "is_attentive": false,
+          "confidence": 0.07826535403728485
+        }
+      ]
+    },
+    {
+      "frame_number": 13,
+      "timestamp": 13.0,
+      "faces_detected": 1,
+      "attention_score": 0.0,
+      "faces": [
+        {
+          "face": {
+            "x": 410,
+            "y": 178,
+            "width": 336,
+            "height": 336
+          },
+          "is_attentive": false,
+          "confidence": 0.07347971946001053
+        }
+      ]
+    },
+    {
+      "frame_number": 14,
+      "timestamp": 14.0,
+      "faces_detected": 1,
+      "attention_score": 0.0,
+      "faces": [
+        {
+          "face": {
+            "x": 558,
+            "y": 179,
+            "width": 367,
+            "height": 367
+          },
+          "is_attentive": false,
+          "confidence": 0.06518068164587021
+        }
+      ]
+    },
+    {
+      "frame_number": 15,
+      "timestamp": 15.0,
+      "faces_detected": 1,
+      "attention_score": 0.0,
+      "faces": [
+        {
+          "face": {
+            "x": 468,
+            "y": 231,
+            "width": 373,
+            "height": 373
+          },
+          "is_attentive": false,
+          "confidence": 0.03728228434920311
+        }
+      ]
+    }
+  ]
+}
