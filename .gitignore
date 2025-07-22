@@ -1,2 +1,5 @@
 # Ignore specific model file
 Model/HL_vgg19_model.pth
+
+# Or ignore all model files in a directory
+Model/*
