@@ -11,8 +11,6 @@ A modern Flask web application for analyzing attention levels in videos using AI
 - Animated, responsive, and modern user interface
 - Supports deletion of uploaded videos and results
 
-## Demo
-![Demo Screenshot](static/demo-screenshot.png) <!-- Add a screenshot if available -->
 
 ## Requirements
 - Python 3.7+
@@ -77,8 +75,6 @@ attention_detector/
 4. Push to the branch (`git push origin feature/your-feature`)
 5. Create a Pull Request
 
-## License
-[MIT License](LICENSE)
 
 ## Acknowledgements
 - [Flask](https://flask.palletsprojects.com/)
